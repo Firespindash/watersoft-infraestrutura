@@ -14,8 +14,8 @@ Planejamento de infraestrutura para uma empresa fictícia de consultoria com 4 a
 Comece por `01-Empresa` e siga as pastas `02` a `07`. Em cada uma, abra a planilha ou o documento de mesmo nome que a pasta, em `06-Evidencias` os nomes possuem um prefixo como `01-`, `02-`, e etc. para indicar a pasta que se refere.
 
 ## Links técnicos
-Tinkercad: https://www.tinkercad.com/things/l2oCv8lUUgh-sensor-de-temperatura 
+Tinkercad: https://www.tinkercad.com/things/l2oCv8lUUgh-sensor-de-temperatura
 
 **Ferramentas:** d2, pandoc, Draw.io, scripts customizados, Tinkercad e GitHub.
 
-**Última atualização:** 21/11/2026
+**Última atualização:** 28/11/2026
